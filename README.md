@@ -3,9 +3,10 @@
 **B.Tech AI & Data Science (2026) · Software Developer · Python, ML & Full-Stack**  
 Chennai, Tamil Nadu, India · Open to entry-level Software Developer, Python Full-Stack, AI/ML Trainee & Data Analyst roles.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-c8f550?style=flat-square&labelColor=11110e)](https://rohitmariyan951-cloud.github.io)
+[![Resume](https://img.shields.io/badge/Resume-PDF_2026-11110e?style=flat-square)](https://rohitmariyan951-cloud.github.io/resume/Rohit_Marian_Resume_2026.pdf)
 [![Email](https://img.shields.io/badge/Email-rohitmariyan951%40gmail.com-111318?style=flat-square)](mailto:rohitmariyan951@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Chennai%2C_India-10b981?style=flat-square)](#)
-[![Open_to_Work](https://img.shields.io/badge/Status-Open_to_Entry--Level_Roles-2f7fd4?style=flat-square)](#)
 
 ---
 
@@ -38,6 +39,6 @@ Chennai, Tamil Nadu, India · Open to entry-level Software Developer, Python Ful
 ---
 
 ### Beyond Code 🎵
-I also write and create original music — links and a full interactive portfolio site are coming right here soon.
+I also write and release original music on YouTube — listen directly inside my [portfolio website](https://rohitmariyan951-cloud.github.io#music).
 
 *Always learning, shipping small projects consistently, and open to collaborating on entry-level engineering and data problems.*
